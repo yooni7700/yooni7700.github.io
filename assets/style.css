@@ -245,6 +245,21 @@ table.phrases th{background:var(--brand-soft);color:var(--brand-dark);font-size:
 .ad-note{font-size:12.5px;color:var(--muted);margin:8px 0 0;line-height:1.55}
 .ad-region.has-card .ad-note{display:none}
 
+/* ---------- pdf cta ---------- */
+.pdf-cta{margin:0 auto 8px}
+.pdf-cta-body{background:#fff;border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:var(--radius);padding:20px 24px 18px;box-shadow:var(--shadow)}
+.pdf-cta-kicker{margin:0 0 4px;font-size:12.5px;font-weight:800;letter-spacing:.05em;color:var(--brand)}
+.pdf-cta h2{font-size:clamp(19px,2.2vw,22px);letter-spacing:-.03em;margin:0 0 8px}
+.pdf-cta p{font-size:14.8px;color:var(--ink-soft);margin:0 0 10px;max-width:60em}
+.pdf-cta .pdf-cta-price{margin:2px 0 14px;font-size:15.5px;color:var(--ink)}
+.pdf-cta .pdf-cta-sale{font-weight:800;color:var(--accent)}
+.pdf-cta .pdf-cta-was{color:var(--muted);text-decoration:line-through;margin-left:4px;font-size:14px}
+.pdf-cta .pdf-cta-action{margin:0}
+.pdf-cta-btn{display:inline-block;background:var(--brand);color:#fff;font-weight:800;font-size:15.5px;text-decoration:none;padding:11px 20px;border-radius:999px;transition:background .15s ease}
+.pdf-cta-btn:hover{background:var(--brand-dark);color:#fff}
+.pdf-cta .pdf-cta-note{margin:12px 0 0;font-size:12.8px;color:var(--muted)}
+@media (max-width:640px){.pdf-cta-body{padding:18px 18px 16px}}
+
 /* ---------- footer ---------- */
 .site-footer{background:#102a33;color:#cfe0e3;margin-top:40px;padding:34px 0 30px;font-size:14.3px;line-height:1.7}
 .site-footer .footer-brand{font-weight:800;color:#fff;font-size:16px;margin-bottom:8px}
@@ -255,7 +270,7 @@ table.phrases th{background:var(--brand-soft);color:var(--brand-dark);font-size:
 
 /* ---------- print ---------- */
 @media print{
-  .site-header,.site-nav,.ad-region,.toc,.skip,.totop{display:none!important}
+  .site-header,.site-nav,.ad-region,.pdf-cta,.toc,.skip,.totop{display:none!important}
   body{background:#fff;font-size:11pt}
   .place,.card,.callout,.table-wrap,.check-group{box-shadow:none;break-inside:avoid}
   .page-grid{display:block}
